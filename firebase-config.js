@@ -8,12 +8,12 @@
 // ============================================================================
 
 const firebaseConfig = {
-  apiKey: "DAN_API_KEY_VAO_DAY",
-  authDomain: "DAN_PROJECT_ID.firebaseapp.com",
-  projectId: "DAN_PROJECT_ID",
-  storageBucket: "DAN_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "DAN_MESSAGING_SENDER_ID",
-  appId: "DAN_APP_ID"
+ apiKey: "AIzaSyATa3kB8AiBpT7dZd0w42Z8YodLpgsGMGU",
+  authDomain: "quan-ly-hsv.firebaseapp.com",
+  projectId: "quan-ly-hsv",
+  storageBucket: "quan-ly-hsv.firebasestorage.app",
+  messagingSenderId: "951102740590",
+  appId: "1:951102740590:web:0d5a726269e48547e9ae7f"
 };
 
 window.FIREBASE_CONFIG = firebaseConfig;
